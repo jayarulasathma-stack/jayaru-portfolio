@@ -1,0 +1,197 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #111113;
+  color: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Background noise texture */
+.bg-noise {
+  background-image: url('/assets/d0800.png');
+  background-size: 1024px 1024px;
+  background-repeat: repeat;
+  opacity: 0.04;
+  pointer-events: none;
+}
+
+/* Background vertical grid lines */
+.bg-grid-lines {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: calc(100% / 4) 100%;
+}
+
+/* Brutalist corner brackets helper */
+.corner-tl {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-top: 1px solid #FF4F22;
+  border-left: 1px solid #FF4F22;
+}
+
+.corner-tr {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 8px;
+  height: 8px;
+  border-top: 1px solid #FF4F22;
+  border-right: 1px solid #FF4F22;
+}
+
+.corner-bl {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-bottom: 1px solid #FF4F22;
+  border-left: 1px solid #FF4F22;
+}
+
+.corner-br {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 8px;
+  height: 8px;
+  border-bottom: 1px solid #FF4F22;
+  border-right: 1px solid #FF4F22;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111113;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2e;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF4F22;
+}
+
+/* Hero entrance animations */
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroFadeScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.96) translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-hero-up {
+  opacity: 0;
+  animation: heroFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-hero-scale {
+  opacity: 0;
+  animation: heroFadeScale 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Marquee infinite scroll */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 25s linear infinite;
+}
+
+/* Color theme pulse loop for Get In Touch */
+@keyframes themeColorLoop {
+  0%, 100% {
+    color: #ffffff;
+    text-shadow: 0 0 0px rgba(255, 79, 34, 0);
+  }
+  50% {
+    color: #FF4F22;
+    text-shadow: 0 0 25px rgba(255, 79, 34, 0.4);
+  }
+}
+
+.animate-theme-color-loop {
+  animation: themeColorLoop 4s ease-in-out infinite;
+}
+
+/* About heading text reveal with theme color flash that settles to original */
+@keyframes aboutRevealWhite {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+    color: #FF4F22;
+  }
+  45% {
+    opacity: 1;
+    transform: translateY(0);
+    color: #FF4F22;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    color: #ffffff;
+  }
+}
+
+@keyframes aboutRevealMuted {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+    color: #FF4F22;
+  }
+  45% {
+    opacity: 1;
+    transform: translateY(0);
+    color: #FF4F22;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    color: rgba(255, 255, 255, 0.4);
+  }
+}
+
+.animate-about-reveal-white {
+  opacity: 0;
+  animation: aboutRevealWhite 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-about-reveal-muted {
+  opacity: 0;
+  animation: aboutRevealMuted 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
