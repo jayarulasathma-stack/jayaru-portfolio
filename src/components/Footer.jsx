@@ -26,12 +26,12 @@ export default function Footer() {
   }, []);
 
   const showcaseCards = [
-    { src: '/assets/08588.png', rot: '-rotate-2' },
-    { src: '/assets/d7afc.png', rot: 'rotate-3' },
-    { src: '/assets/302fb.png', rot: '-rotate-3' },
-    { src: '/assets/34758.png', rot: 'rotate-2' },
-    { src: '/assets/dda8c.png', rot: '-rotate-2' },
-    { src: '/assets/f1703.png', rot: 'rotate-3' },
+    { src: `${import.meta.env.BASE_URL}assets/08588.png`, rot: '-rotate-2' },
+    { src: `${import.meta.env.BASE_URL}assets/d7afc.png`, rot: 'rotate-3' },
+    { src: `${import.meta.env.BASE_URL}assets/302fb.png`, rot: '-rotate-3' },
+    { src: `${import.meta.env.BASE_URL}assets/34758.png`, rot: 'rotate-2' },
+    { src: `${import.meta.env.BASE_URL}assets/dda8c.png`, rot: '-rotate-2' },
+    { src: `${import.meta.env.BASE_URL}assets/f1703.png`, rot: 'rotate-3' },
   ];
   return (
     <footer className="relative w-full border-t border-[#1f1f21] bg-[#111113] overflow-hidden pt-16 md:pt-24 pb-12">
@@ -90,7 +90,7 @@ export default function Footer() {
             }`}
           >
             <span className="font-script text-2xl text-white">Hover</span>
-            <img src="/assets/ece7b.svg" alt="Arrow" className="w-8 h-8 -rotate-45 opacity-80" />
+            <img src={`${import.meta.env.BASE_URL}assets/ece7b.svg`} alt="Arrow" className="w-8 h-8 -rotate-45 opacity-80" />
           </div>
         </div>
       </div>

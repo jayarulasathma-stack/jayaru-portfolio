@@ -6,7 +6,7 @@ export const articlesData = [
     date: "April 28, 2025",
     category: "UX Research",
     readTime: "5 min read",
-    image: "/assets/54ec2.png",
+    image: `${import.meta.env.BASE_URL}assets/54ec2.png`,
     excerpt: "Great UX doesn’t live in spreadsheets — it comes from listening. I reflect on real-world research conversations that changed the course of design decisions, and why empathy beats assumptions every time.",
     content: [
       {
@@ -33,7 +33,7 @@ export const articlesData = [
     date: "March 14, 2025",
     category: "Product Thinking",
     readTime: "7 min read",
-    image: "/assets/3e933.png",
+    image: `${import.meta.env.BASE_URL}assets/3e933.png`,
     excerpt: "When a product just works, you don’t notice the design — and that’s the point. In this post, I unpack how clarity, feedback loops, and thoughtful interactions make all the difference in UX, even when no one’s looking for them.",
     content: [
       {
@@ -55,7 +55,7 @@ export const articlesData = [
     date: "April 3, 2025",
     category: "Systems & Scaling",
     readTime: "6 min read",
-    image: "/assets/2a933.png",
+    image: `${import.meta.env.BASE_URL}assets/2a933.png`,
     excerpt: "Why rigid design tokens fail fast-moving product teams, and how flexible governance keeps living libraries useful, resilient, and human.",
     content: [
       {
@@ -72,7 +72,7 @@ export const articlesData = [
     date: "February 18, 2025",
     category: "UI Craft",
     readTime: "4 min read",
-    image: "/assets/b59dc.png",
+    image: `${import.meta.env.BASE_URL}assets/b59dc.png`,
     excerpt: "Adjusting letter-spacing, font weight optical compensation, and halation effects when crafting editorial layouts on dark backgrounds.",
     content: [
       {

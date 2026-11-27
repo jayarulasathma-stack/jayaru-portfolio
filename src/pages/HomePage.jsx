@@ -97,7 +97,7 @@ export default function HomePage() {
             >
               <CornerBrackets color="border-[#FF4F22]" />
               <img
-                src="/assets/jayaru-portrait.png"
+                src={`${import.meta.env.BASE_URL}assets/jayaru-portrait.png`}
                 alt="Jayaru Portrait"
                 className="w-full h-full object-cover object-top hover:scale-105 transition-all duration-500"
               />

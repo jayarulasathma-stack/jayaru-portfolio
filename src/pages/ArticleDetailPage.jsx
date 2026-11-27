@@ -83,7 +83,7 @@ export default function ArticleDetailPage() {
         <div className="mt-16 p-8 bg-[#161618] border border-[#1f1f21] relative flex flex-col sm:flex-row items-center gap-6">
           <CornerBrackets color="border-white/20" />
           <div className="w-16 h-16 rounded-full overflow-hidden bg-[#1d1d1f] border border-[#FF4F22] shrink-0">
-            <img src="/assets/jayaru-portrait.png" alt="Jayaru" className="w-full h-full object-cover object-top" />
+            <img src={`${import.meta.env.BASE_URL}assets/jayaru-portrait.png`} alt="Jayaru" className="w-full h-full object-cover object-top" />
           </div>
           <div>
             <span className="text-xs font-mono text-[#FF4F22] uppercase block mb-1">WRITTEN BY</span>

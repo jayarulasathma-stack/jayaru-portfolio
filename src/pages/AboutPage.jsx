@@ -75,7 +75,7 @@ export default function AboutPage() {
             <div className="relative w-full max-w-[420px] aspect-[3/4] bg-[#1d1d1f] border border-[#1f1f21] overflow-hidden">
               <CornerBrackets />
               <img
-                src="/assets/about-philosophy.jpg"
+                src={`${import.meta.env.BASE_URL}assets/about-philosophy.jpg`}
                 alt="Jayaru at work"
                 className="w-full h-full object-cover"
               />
