@@ -2,6 +2,7 @@ import React, { useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import CornerBrackets from './CornerBrackets';
 import TextReveal from './TextReveal';
+import RevealOnScroll from './RevealOnScroll';
 
 export default function Footer() {
   const showcaseRef = useRef(null);
@@ -205,20 +206,24 @@ export default function Footer() {
         </div>
 
         {/* Bottom copyright bar */}
-        <div className="pt-8 border-t border-[#1f1f21] flex flex-col sm:flex-row items-center justify-between text-xs text-white/40 gap-4">
-          <p>© 2025 Jayaru. All rights reserved.</p>
-          <div className="flex items-center gap-6">
-            <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
-            <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
+        <RevealOnScroll delay={150}>
+          <div className="pt-8 border-t border-[#1f1f21] flex flex-col sm:flex-row items-center justify-between text-xs text-white/40 gap-4">
+            <p>© 2025 Jayaru. All rights reserved.</p>
+            <div className="flex items-center gap-6">
+              <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
+              <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
+            </div>
           </div>
-        </div>
+        </RevealOnScroll>
 
         {/* Large Decorative JAYARU text */}
-        <div className="mt-8 select-none pointer-events-none overflow-hidden">
-          <span className="font-oswald text-[12vw] font-bold text-white/[0.07] tracking-tight uppercase leading-none block text-center">
-            JAYARU
-          </span>
-        </div>
+        <RevealOnScroll delay={250}>
+          <div className="mt-8 select-none pointer-events-none overflow-hidden">
+            <span className="font-oswald text-[12vw] font-bold text-white/[0.07] tracking-tight uppercase leading-none block text-center">
+              JAYARU
+            </span>
+          </div>
+        </RevealOnScroll>
       </div>
     </footer>
   );
