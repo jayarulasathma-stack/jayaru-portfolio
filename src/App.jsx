@@ -23,7 +23,7 @@ function ScrollToTop() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTop />
       <div className="min-h-screen flex flex-col bg-[#111113] text-white selection:bg-[#FF4F22] selection:text-white">
         <Navbar />
