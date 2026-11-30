@@ -7,7 +7,7 @@ export const statsData = [
   },
   {
     number: "",
-    badge: null,
+    badge: "[ AWARDS ]",
     label: "Immersive Futures 2026",
     desc: "Certified by the American Center — an eight-week programme focused on Super Intelligence, Virtual Reality, Augmented Reality, and Spatial Computing."
   }
