@@ -1,8 +1,8 @@
 export const statsData = [
   {
-    number: "06",
+    number: "01",
     badge: "[ + ]",
-    label: "Years of design experience",
+    label: "Year of design experience",
     desc: "I’ve been designing things people enjoy using for years — with care, curiosity, and consistency."
   },
   {
