@@ -83,7 +83,7 @@ export default function HomePage() {
             >
               <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
               <span>/</span>
-              <a href="https://x.com" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">X.com</a>
+              <a href="https://wa.me/94782828721" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">WhatsApp</a>
               <span>/</span>
               <a href="https://instagram.com" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">Instagram</a>
             </div>

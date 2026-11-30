@@ -174,7 +174,7 @@ export default function Footer() {
               </TextReveal>
               <ul className="space-y-2.5 text-sm text-white/50">
                 {[
-                  { name: 'X.com', url: 'https://x.com' },
+                  { name: 'WhatsApp', url: 'https://wa.me/94782828721' },
                   { name: 'LinkedIn', url: 'https://linkedin.com' },
                   { name: 'Instagram', url: 'https://instagram.com' },
                   { name: 'Facebook', url: 'https://facebook.com' },
