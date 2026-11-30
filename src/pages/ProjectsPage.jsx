@@ -115,6 +115,45 @@ export default function ProjectsPage() {
               <span>DEV &amp; DESIGN</span>
             </div>
           </div>
+
+          {/* Animated Coming Soon Card */}
+          <div className="group bg-[#161618] border border-[#232326] relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:border-[#FF4F22]/70">
+            <CornerBrackets color="border-[#FF4F22]/60" />
+
+            <div className="aspect-[16/10] w-full overflow-hidden bg-[#121214] relative flex items-center justify-center">
+              {/* Animated looping glowing orb background */}
+              <div className="absolute w-44 h-44 rounded-full bg-[#FF4F22]/15 blur-2xl animate-pulse pointer-events-none" />
+              <div className="absolute inset-0 bg-[radial-gradient(#FF4F22_1px,transparent_1px)] [background-size:16px_16px] opacity-15" />
+
+              <div className="relative z-10 flex flex-col items-center gap-3 text-center px-4">
+                <div className="flex items-center gap-2 px-3 py-1 bg-[#FF4F22]/10 border border-[#FF4F22]/30 text-[#FF4F22] text-[11px] font-mono uppercase tracking-widest rounded-full">
+                  <span className="w-2 h-2 rounded-full bg-[#FF4F22] animate-ping" />
+                  <span>IN THE LAB</span>
+                </div>
+                <h4 className="font-oswald text-2xl sm:text-3xl font-semibold tracking-wider text-white uppercase animate-pulse">
+                  MORE PROJECTS
+                  <span className="block text-[#FF4F22]">COMING SOON</span>
+                </h4>
+              </div>
+            </div>
+
+            <div className="p-6">
+              <div className="flex items-center justify-between mb-2">
+                <h3 className="font-oswald text-xl font-medium text-white transition-colors">
+                  Upcoming Works
+                </h3>
+                <span className="w-2 h-2 rounded-full bg-[#FF4F22] animate-ping" />
+              </div>
+              <p className="text-xs text-white/50 leading-relaxed line-clamp-2">
+                New digital experiences, interactive web applications, and creative experiments are currently in active development.
+              </p>
+            </div>
+
+            <div className="px-6 pb-6 pt-2 border-t border-[#232326] flex items-center justify-between text-[11px] font-mono text-white/40">
+              <span className="text-[#FF4F22]">STATUS: COOKING</span>
+              <span>2025 RELEASES</span>
+            </div>
+          </div>
         </div>
       </section>
     </div>
