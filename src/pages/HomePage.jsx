@@ -130,33 +130,8 @@ export default function HomePage() {
       {/* Stats & Trust Section */}
       <section className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 md:px-12 py-16 border-t border-[#1f1f21]">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-          {/* Trust Rating Card */}
-          <RevealOnScroll className="lg:col-span-4 flex">
-            <div className="w-full p-8 bg-[#161618] border border-[#1f1f21] relative flex flex-col justify-between">
-              <CornerBrackets />
-              <div>
-                <div className="flex items-center gap-1 text-[#FF4F22] mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} size={16} fill="#FF4F22" />
-                  ))}
-                </div>
-                <h3 className="font-oswald text-4xl font-semibold text-white tracking-tight mb-2">
-                  Satisfaction
-                </h3>
-                <p className="text-sm text-white/60 leading-relaxed">
-                  Trusted by clients worldwide — building long-term trust through clear communication,
-                  rigorous design, and reliable delivery.
-                </p>
-              </div>
-              <div className="mt-8 pt-6 border-t border-[#232326] flex items-center justify-between">
-                <span className="text-xs font-mono text-white/40">5.0 CLIENT RATING</span>
-                <span className="text-xs text-[#FF4F22] font-semibold">VERIFIED FEEDBACK</span>
-              </div>
-            </div>
-          </RevealOnScroll>
-
-          {/* 4 Stats Grid */}
-          <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {/* Stats Grid */}
+          <div className="lg:col-span-12 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {statsData.map((stat, idx) => (
               <RevealOnScroll key={idx} delay={idx * 100} className="flex">
                 <div className="w-full p-6 bg-[#161618] border border-[#1f1f21] relative hover:border-[#FF4F22]/50 transition-colors">
