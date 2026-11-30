@@ -71,18 +71,50 @@ export default function ProjectsPage() {
       <section className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 md:px-12 pb-24 border-t border-[#1f1f21] pt-16">
         <div className="mb-10 flex items-center justify-between">
           <h2 className="font-oswald text-3xl sm:text-4xl font-semibold text-white tracking-tight">
-            All Projects
+            All Projects (1)
           </h2>
           <span className="text-xs font-mono text-white/40">EXPLORE ARCHIVE</span>
         </div>
 
-        <div className="py-20 text-center border border-dashed border-[#232326] bg-[#161618]/50">
-          <p className="text-sm font-mono text-white/50 uppercase tracking-wider mb-2">
-            No projects available yet
-          </p>
-          <p className="text-xs text-white/30">
-            Check back soon for upcoming works and case studies.
-          </p>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="group block bg-[#161618] border border-[#1f1f21] relative overflow-hidden transition-all duration-300 hover:border-[#FF4F22] flex flex-col justify-between">
+            <CornerBrackets color="border-[#FF4F22]" />
+
+            <div>
+              <div className="aspect-[16/10] w-full overflow-hidden bg-black relative">
+                <video
+                  src={`${import.meta.env.BASE_URL}assets/featured-project.mp4`}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute top-3 left-3 bg-[#111113]/80 backdrop-blur-md px-2.5 py-0.5 text-[11px] font-mono text-white uppercase border border-[#1f1f21]">
+                  Web Development
+                </div>
+              </div>
+
+              <div className="p-6">
+                <div className="flex items-center justify-between mb-2">
+                  <h3 className="font-oswald text-xl font-medium text-white group-hover:text-[#FF4F22] transition-colors">
+                    Featured Project Showcase
+                  </h3>
+                  <div className="w-7 h-7 border border-white/20 flex items-center justify-center text-white group-hover:bg-[#FF4F22] group-hover:border-[#FF4F22] transition-colors shrink-0">
+                    <ArrowUpRight size={14} />
+                  </div>
+                </div>
+                <p className="text-xs text-white/50 leading-relaxed line-clamp-2">
+                  Interactive web application showcase featuring responsive design, high performance, and modern visual aesthetics.
+                </p>
+              </div>
+            </div>
+
+            <div className="px-6 pb-6 pt-2 border-t border-[#232326] flex items-center justify-between text-[11px] font-mono text-white/40">
+              <span>YEAR: 2025</span>
+              <span>DEV &amp; DESIGN</span>
+            </div>
+          </div>
         </div>
       </section>
     </div>
