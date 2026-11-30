@@ -141,7 +141,7 @@ export default function HomePage() {
                   ))}
                 </div>
                 <h3 className="font-oswald text-4xl font-semibold text-white tracking-tight mb-2">
-                  96+ Satisfaction
+                  Satisfaction
                 </h3>
                 <p className="text-sm text-white/60 leading-relaxed">
                   Trusted by clients worldwide — building long-term trust through clear communication,
