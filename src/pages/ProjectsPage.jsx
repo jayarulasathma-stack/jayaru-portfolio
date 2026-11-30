@@ -151,7 +151,7 @@ export default function ProjectsPage() {
 
             <div className="px-6 pb-6 pt-2 border-t border-[#232326] flex items-center justify-between text-[11px] font-mono text-white/40">
               <span className="text-[#FF4F22]">STATUS: COOKING</span>
-              <span>2025 RELEASES</span>
+              <span>2026 RELEASES</span>
             </div>
           </div>
         </div>
