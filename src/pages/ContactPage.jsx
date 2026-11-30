@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Mail, Phone, MapPin, Send, CheckCircle2, ChevronDown } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, CheckCircle2, ChevronDown, Sparkles } from 'lucide-react';
 import CornerBrackets from '../components/CornerBrackets';
 import { clientLogos, faqList } from '../data/siteData';
 
@@ -105,6 +105,30 @@ export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
+  const [inView, setInView] = useState(false);
+  const gridRef = useRef(null);
+
+  useEffect(() => {
+    const node = gridRef.current;
+    if (!node) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true);
+          observer.unobserve(node);
+        }
+      },
+      { threshold: 0.15 }
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
+  const isFormFilled = Boolean(
+    formData.name.trim() &&
+    formData.email.trim() &&
+    formData.message.trim()
+  );
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -161,9 +185,15 @@ export default function ContactPage() {
         </div>
 
         {/* Contact Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-8">
-          {/* Left Column: Direct info & Availability */}
-          <div className="lg:col-span-5 space-y-8">
+        <div ref={gridRef} className="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-8">
+          {/* Left Column: Direct info & Availability (Animated slide in from Left) */}
+          <div
+            className={`lg:col-span-5 space-y-8 transition-all duration-1000 ease-out ${
+              inView
+                ? 'opacity-100 translate-x-0'
+                : 'opacity-0 -translate-x-12'
+            }`}
+          >
             <div className="p-8 bg-[#161618] border border-[#1f1f21] relative space-y-6">
               <CornerBrackets />
               <h3 className="font-oswald text-2xl font-medium text-white tracking-tight">
@@ -231,8 +261,14 @@ export default function ContactPage() {
             </div>
           </div>
 
-          {/* Right Column: Interactive Form */}
-          <div className="lg:col-span-7">
+          {/* Right Column: Interactive Form (Animated slide in from Right) */}
+          <div
+            className={`lg:col-span-7 transition-all duration-1000 ease-out delay-200 ${
+              inView
+                ? 'opacity-100 translate-x-0'
+                : 'opacity-0 translate-x-12'
+            }`}
+          >
             <div className="p-8 sm:p-12 bg-[#161618] border border-[#1f1f21] relative">
               <CornerBrackets color="border-[#FF4F22]" />
 
@@ -321,11 +357,23 @@ export default function ContactPage() {
 
                   <button
                     type="submit"
-                    className="relative w-full py-4 bg-[#FF4F22] text-white font-medium text-base hover:bg-[#e03f15] transition-all flex items-center justify-center gap-2 group"
+                    disabled={isSubmitting}
+                    className={`relative w-full py-4 text-white font-medium text-base transition-all duration-300 flex items-center justify-center gap-2 group overflow-hidden ${
+                      isFormFilled
+                        ? 'bg-[#FF4F22] hover:bg-[#e03f15] shadow-[0_0_25px_rgba(255,79,34,0.45)] scale-[1.01] animate-pulse ring-2 ring-[#FF4F22]/50'
+                        : 'bg-[#FF4F22]/80 hover:bg-[#FF4F22]'
+                    }`}
                   >
                     <CornerBrackets color="border-white" />
-                    <span>Send Message</span>
-                    <Send size={16} className="group-hover:translate-x-1 transition-transform" />
+                    {isFormFilled && (
+                      <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full animate-[shimmer_2s_infinite]" />
+                    )}
+                    <span>{isSubmitting ? 'Sending...' : 'Send Message'}</span>
+                    {isFormFilled ? (
+                      <Sparkles size={16} className="text-white animate-spin" />
+                    ) : (
+                      <Send size={16} className="group-hover:translate-x-1 transition-transform" />
+                    )}
                   </button>
                 </form>
               )}
