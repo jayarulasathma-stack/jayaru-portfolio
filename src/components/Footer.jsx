@@ -27,12 +27,12 @@ export default function Footer() {
   }, []);
 
   const showcaseCards = [
-    { src: `${import.meta.env.BASE_URL}assets/08588.png`, rot: '-rotate-2' },
-    { src: `${import.meta.env.BASE_URL}assets/d7afc.png`, rot: 'rotate-3' },
-    { src: `${import.meta.env.BASE_URL}assets/302fb.png`, rot: '-rotate-3' },
-    { src: `${import.meta.env.BASE_URL}assets/34758.png`, rot: 'rotate-2' },
-    { src: `${import.meta.env.BASE_URL}assets/dda8c.png`, rot: '-rotate-2' },
-    { src: `${import.meta.env.BASE_URL}assets/f1703.png`, rot: 'rotate-3' },
+    { src: `${import.meta.env.BASE_URL}assets/showcase-1.jpg`, rot: '-rotate-2' },
+    { src: `${import.meta.env.BASE_URL}assets/showcase-2.jpg`, rot: 'rotate-3' },
+    { src: `${import.meta.env.BASE_URL}assets/showcase-3.jpg`, rot: '-rotate-3' },
+    { src: `${import.meta.env.BASE_URL}assets/showcase-4.jpg`, rot: 'rotate-2' },
+    { src: `${import.meta.env.BASE_URL}assets/showcase-5.jpg`, rot: '-rotate-2' },
+    { src: `${import.meta.env.BASE_URL}assets/showcase-6.jpg`, rot: 'rotate-3' },
   ];
   return (
     <footer className="relative w-full border-t border-[#1f1f21] bg-[#111113] overflow-hidden pt-16 md:pt-24 pb-12">
