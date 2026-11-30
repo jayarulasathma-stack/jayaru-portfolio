@@ -8,20 +8,8 @@ export const statsData = [
   {
     number: "",
     badge: null,
-    label: "Satisfied clients",
-    desc: "Happy to have worked with great people and teams — building trust through clear design."
-  },
-  {
-    number: "",
-    badge: null,
     label: "Awards",
     desc: "A few nice recognitions along the way — for design that feels right, works well, and connects with people."
-  },
-  {
-    number: "",
-    badge: null,
-    label: "Projects done successfully",
-    desc: "Real work, done well — launched with purpose, backed by results, and shaped by real user needs."
   }
 ];
 
