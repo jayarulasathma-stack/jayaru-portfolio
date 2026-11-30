@@ -75,7 +75,7 @@ export default function Footer() {
                   : 'opacity-0 translate-y-12 scale-90'
               }`}
             >
-              <img src={card.src} alt="Showcase" className="w-full h-full object-cover" />
+              <img src={card.src} alt={`Jayaru web development and design showcase ${idx + 1}`} className="w-full h-full object-cover" />
               <CornerBrackets />
             </div>
           ))}
