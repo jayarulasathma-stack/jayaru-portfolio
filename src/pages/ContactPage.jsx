@@ -370,7 +370,9 @@ export default function ContactPage() {
                     )}
                     <span>{isSubmitting ? 'Sending...' : 'Send Message'}</span>
                     {isFormFilled ? (
-                      <Sparkles size={16} className="text-white animate-spin" />
+                      <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-black/30 border border-white/40 text-xs font-oswald font-bold text-white animate-spin">
+                        J
+                      </span>
                     ) : (
                       <Send size={16} className="group-hover:translate-x-1 transition-transform" />
                     )}
