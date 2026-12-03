@@ -6,39 +6,39 @@ const OG_IMAGE = `${BASE_URL}/assets/jayaru-portrait.png`;
 
 const pageMeta = {
   '/': {
-    title: 'Jayaru | Digital Creative & Web Developer — Sri Lanka',
+    title: 'Jayaru Lasathma | Digital Creative & Web Developer — Sri Lanka',
     description:
-      'Jayaru is a Digital Creative and Web Developer based in Kalutara, Sri Lanka. Specializing in React, Tailwind CSS, 3D Design, Game Development, and immersive digital experiences.',
+      'Jayaru Lasathma (Jayaru) is a Digital Creative and Web Developer based in Kalutara, Sri Lanka. Specializing in React, Tailwind CSS, 3D Design, Game Development, and immersive digital experiences.',
     keywords:
-      'Jayaru, Jayarulasathma, Web Developer Sri Lanka, Digital Creative, React Developer, 3D Designer, Game Developer, Kalutara, Portfolio, Frontend Developer',
+      'Jayaru Lasathma, jayaru lasathma, Jayarulasathma, Jayaru, Web Developer Sri Lanka, Digital Creative, React Developer, 3D Designer, Game Developer, Kalutara, Portfolio, Frontend Developer',
   },
   '/about': {
-    title: 'About Jayaru | Digital Creative & Web Developer',
+    title: 'About Jayaru Lasathma | Digital Creative & Web Developer',
     description:
-      'Learn about Jayaru — a multidisciplinary Digital Creative and Web Developer from Kalutara, Sri Lanka, with experience in web development, game development, 3D design, and AI.',
+      'Learn about Jayaru Lasathma (Jayaru) — a multidisciplinary Digital Creative and Web Developer from Kalutara, Sri Lanka, with experience in web development, game development, 3D design, and AI.',
     keywords:
-      'About Jayaru, Jayarulasathma, Web Developer, Game Developer, 3D Designer, Sri Lanka, Nevucore, Immersive Futures 2026, American Center',
+      'About Jayaru Lasathma, Jayaru Lasathma, Jayarulasathma, Web Developer, Game Developer, 3D Designer, Sri Lanka, Nevucore, Immersive Futures 2026, American Center',
   },
   '/projects': {
-    title: 'Projects | Jayaru — Digital Creative & Web Developer',
+    title: 'Projects | Jayaru Lasathma — Digital Creative & Web Developer',
     description:
-      'Explore Jayaru\'s portfolio of web development, 3D design, and game development projects. Innovative digital experiences crafted with React, Three.js, and modern web technologies.',
+      'Explore Jayaru Lasathma\'s portfolio of web development, 3D design, and game development projects. Innovative digital experiences crafted with React, Three.js, and modern web technologies.',
     keywords:
-      'Jayaru Projects, Web Development Portfolio, 3D Design Projects, Game Development, React Projects, Sri Lanka Developer Portfolio',
+      'Jayaru Lasathma Projects, Jayaru Projects, Web Development Portfolio, 3D Design Projects, Game Development, React Projects, Sri Lanka Developer Portfolio',
   },
   '/articles': {
-    title: 'Articles & News | Jayaru — Digital Creative',
+    title: 'Articles & News | Jayaru Lasathma — Digital Creative',
     description:
-      'Insights, tutorials, and thoughts on web development, 3D design, game development, AI, and the future of digital creativity by Jayaru.',
+      'Insights, tutorials, and thoughts on web development, 3D design, game development, AI, and the future of digital creativity by Jayaru Lasathma.',
     keywords:
-      'Jayaru Articles, Web Development Blog, 3D Design Tips, Game Development Insights, AI, Spatial Computing, Sri Lanka Developer',
+      'Jayaru Lasathma Articles, Jayaru Blog, Web Development Blog, 3D Design Tips, Game Development Insights, AI, Spatial Computing, Sri Lanka Developer',
   },
   '/contact': {
-    title: 'Contact Jayaru | Hire a Web Developer & Digital Creative',
+    title: 'Contact Jayaru Lasathma | Hire a Web Developer & Digital Creative',
     description:
-      'Get in touch with Jayaru for web development projects, 3D design, game development, or creative collaborations. Based in Kalutara, Sri Lanka. Available for freelance work.',
+      'Get in touch with Jayaru Lasathma for web development projects, 3D design, game development, or creative collaborations. Based in Kalutara, Sri Lanka. Available for freelance work.',
     keywords:
-      'Contact Jayaru, Hire Web Developer Sri Lanka, Freelance Developer, React Developer, 3D Designer for Hire, Digital Creative Sri Lanka',
+      'Contact Jayaru Lasathma, Hire Web Developer Sri Lanka, Freelance Developer, React Developer, 3D Designer for Hire, Digital Creative Sri Lanka',
   },
 };
 
